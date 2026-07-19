@@ -1,0 +1,11 @@
+{
+  "name": "WorldCup AI Companion 2026",
+  "description": "A modern, premium, full-stack AI-powered companion application for fans, volunteers, security, and stadium operations at the FIFA World Cup 2026.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
